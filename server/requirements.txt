@@ -1,0 +1,4 @@
+# 验证服务器依赖
+Flask>=2.0.0
+Flask-SQLAlchemy>=3.0.0
+requests>=2.28.0
